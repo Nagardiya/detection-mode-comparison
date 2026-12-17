@@ -12,8 +12,10 @@ This project compares application responses with Detection Mode enabled and disa
 - Collected responses using a Python automation script.
 - Saved responses in CSV files for comparison.
 
+
 ## Objective
 To compare both test results and identify which mode provides better and more accurate responses.
+
 
 ## Technology
 Python, REST API, CSV, Automation.
